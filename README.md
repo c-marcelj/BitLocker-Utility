@@ -1,4 +1,4 @@
-# BitLocker-Utility-3.0
+# BitLocker-Utility-3.0 
  
 The tool that can help the IT Support users, It is designed so that users who have problems starting the computer with an encrypted hard drive to retrieve the information in it.
 ![""](Screenshots/BitLockerUtilityGif.gif)
